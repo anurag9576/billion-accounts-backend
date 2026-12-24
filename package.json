@@ -1,0 +1,26 @@
+{
+  "name": "account-checker-backend",
+  "version": "1.0.0",
+  "description": "High-scale Node.js + Express + MongoDB username & email availability checker and race-condition-safe signup service",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "mongodb",
+    "mongoose",
+    "signup",
+    "availability-checker"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}
